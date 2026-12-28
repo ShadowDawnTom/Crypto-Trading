@@ -1,0 +1,23 @@
+# 只允许应用用到的历史基线和公开数据，排除新增账本、新闻及缓存。
+*.json
+!history.json
+!validation.json
+!reserve.json
+!snapshot.json
+!lab-report.json
+!spot-report.json
+!spot-headlines.json
+!spot-binance.json
+!spot-gate.json
+!spot-gtc.json
+!swing-report.json
+!swing-history.json
+!hourly.json
+!audit-year.json
+.env*
+*.log
+*.tmp
+*.pem
+*.key
+Caddyfile
+node_modules/

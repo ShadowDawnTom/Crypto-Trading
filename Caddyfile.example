@@ -1,0 +1,8 @@
+crypto.shadowdawn.xyz {
+    basic_auth {
+        viewer REPLACE_WITH_BCRYPT_HASH
+    }
+    reverse_proxy 127.0.0.1:5178 {
+        header_up -Authorization
+    }
+}

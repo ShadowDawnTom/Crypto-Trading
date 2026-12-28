@@ -1,0 +1,17 @@
+[Unit]
+Description=CoinPulse dashboard
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=coinpulse
+WorkingDirectory=/opt/coinpulse
+ExecStart=/usr/bin/node /opt/coinpulse/server.mjs
+Restart=on-failure
+RestartSec=10
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

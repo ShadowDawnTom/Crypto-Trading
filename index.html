@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>CoinPulse · 量化看板</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M1 18h7l6-14 5 24 5-14h7' stroke='%2336e3b5' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#market" aria-label="CoinPulse 首页">
+        <svg viewBox="0 0 40 36" width="39" height="35" aria-hidden="true">
+          <path d="M2 21h7L16 5l7 26 7-17 3 7h5" fill="none" stroke="currentColor" stroke-width="4.3" stroke-linejoin="round" stroke-linecap="round"/>
+        </svg>CoinPulse
+      </a>
+      <nav id="nav" aria-label="主导航"></nav>
+      <div class="utilities">
+        <span id="status" role="status">连接行情中</span>
+        <button id="refresh" class="icon" title="刷新行情" aria-label="刷新行情"></button>
+        <i class="divider"></i>
+        <button id="theme" class="icon" title="切换主题" aria-label="切换主题"></button>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="notice"></div>
+    <div id="page"><div class="loading">正在读取市场行情…</div></div>
+    <footer id="foot"></footer>
+  </main>
+  <dialog id="modal" aria-labelledby="modal-title"></dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
